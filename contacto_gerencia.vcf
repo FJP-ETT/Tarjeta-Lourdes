@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Burgos Loor;María de Lourdes;;;
+FN:María de Lourdes Burgos Loor
+ORG:Autobuses y Microbuses Andalucía
+TITLE:Gerente
+TEL;TYPE=WORK,CELL:+34653539488
+EMAIL;TYPE=INTERNET,WORK:gerencia.autobusesandalucia@gmail.com
+ADR;TYPE=WORK:;;Carril de Caldera 29;Lorca;Murcia;30813;España
+GEO:37.619022;-1.726594
+URL:https://fjp-ett.github.io/Tarjeta-Gerencia/
+END:VCARD
